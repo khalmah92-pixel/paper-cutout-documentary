@@ -1,0 +1,8 @@
+node_modules/
+out/
+parts/
+build/
+*.mp3
+*.mp4
+*.wav
+render.log

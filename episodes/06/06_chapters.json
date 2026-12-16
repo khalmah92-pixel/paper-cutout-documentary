@@ -1,0 +1,47 @@
+{
+ "audio": "06_Why_People_Stay_in_Situations_They_Hate.mp3",
+ "duration": 2120.15,
+ "intro_end": 22.0,
+ "chapters": [
+  {
+   "start": 22.0,
+   "name": "Chapter 1"
+  },
+  {
+   "start": 179.7,
+   "name": "Chapter 2"
+  },
+  {
+   "start": 442.9,
+   "name": "Chapter 3"
+  },
+  {
+   "start": 668.7,
+   "name": "Chapter 4"
+  },
+  {
+   "start": 982.0,
+   "name": "Chapter 5"
+  },
+  {
+   "start": 1192.2,
+   "name": "Chapter 6"
+  },
+  {
+   "start": 1375.9,
+   "name": "Chapter 7"
+  },
+  {
+   "start": 1706.8,
+   "name": "Chapter 8"
+  },
+  {
+   "start": 1964.5,
+   "name": "Chapter 9"
+  },
+  {
+   "start": 2095.36,
+   "name": "Outro"
+  }
+ ]
+}
